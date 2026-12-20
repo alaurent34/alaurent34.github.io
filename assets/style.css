@@ -295,6 +295,79 @@ main {
     margin: 0;
 }
 
+/* Org-generated posts retain their exported markup and MathJax setup. */
+.blog-post-content #content {
+    max-width: none;
+    margin: 0;
+}
+
+.blog-post-content h2,
+.blog-post-content h3,
+.blog-post-content h4 {
+    color: var(--ink);
+}
+
+.blog-post-content h2 {
+    margin-top: 0;
+}
+
+.blog-post-content h3 {
+    margin-top: 2rem;
+}
+
+.blog-post-content h4 {
+    margin-top: 1.5rem;
+}
+
+.blog-post-content [class^="section-number-"] {
+    color: var(--accent);
+    font-family: 'Karla', sans-serif;
+    font-size: 0.75em;
+    font-weight: 700;
+}
+
+.blog-post-content .figure {
+    padding: 1rem 0;
+}
+
+.blog-post-content .figure img {
+    max-width: 100%;
+    height: auto;
+}
+
+.blog-post-content table {
+    max-width: 100%;
+    margin: 1rem 0;
+    border: 1px solid var(--line);
+}
+
+.blog-post-content th {
+    color: var(--ink);
+    background: #eef5f2;
+}
+
+.blog-post-content td,
+.blog-post-content th {
+    padding: 0.45rem 0.6rem;
+    border: 1px solid var(--line);
+    overflow-wrap: anywhere;
+}
+
+.blog-post-content pre {
+    padding: 1rem;
+    background: #f5f7f8;
+    border: 1px solid var(--line);
+    border-radius: 0.6rem;
+    font-size: 0.85rem;
+}
+
+.blog-post-content #postamble {
+    margin-top: 2rem;
+    padding-top: 1rem;
+    color: var(--muted);
+    border-top: 1px solid var(--line);
+}
+
 @media (max-width: 40rem) {
     body {
         padding: 1.5rem 1rem 1rem;
