@@ -1,45 +1,141 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Antoine Laurent</title>
-	<script type="application/ld+json">
-	 {
-	     "@context": "http://schema.org",
-	     "@type": "Person",
-	     "url": "https://alaurent34.github.io",
-	     "name": "Antoine Laurent"
-	 }
-	</script>
-	<link href="data:image/x-icon;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQEAYAAABPYyMiAAAABmJLR0T///////8JWPfcAAAACXBIWXMAAABIAAAASABGyWs+AAAAF0lEQVRIx2NgGAWjYBSMglEwCkbBSAcACBAAAeaR9cIAAAAASUVORK5CYII=" rel="icon" type="image/x-icon" />
-	<link href="https://fonts.googleapis.com/css?family=Karla%7CRubik:700" rel="stylesheet">
-	<link rel="stylesheet" href="assets/style.css">
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Antoine Laurent’s corner of the web: data engineering, urban ideas, writing, and a few things he enjoys.">
+        <title>Antoine Laurent</title>
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "url": "https://alaurent34.github.io",
+            "name": "Antoine Laurent",
+            "jobTitle": "Data Engineer",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Montréal",
+                "addressCountry": "CA"
+            },
+            "sameAs": [
+                "https://www.github.com/alaurent34",
+                "https://www.linkedin.com/in/antoine-laurent-105300164/"
+            ]
+        }
+        </script>
+        <link href="data:image/x-icon;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQEAYAAABPYyMiAAAABmJLR0T///////8JWPfcAAAACXBIWXMAAABIAAAASABGyWs+AAAAF0lEQVRIx2NgGAWjYBSMglEwCkbBSAcACBAAAeaR9cIAAAAASUVORK5CYII=" rel="icon" type="image/x-icon">
+        <link href="https://fonts.googleapis.com/css?family=Karla%7CRubik:700" rel="stylesheet">
+        <link rel="stylesheet" href="assets/style.css">
     </head>
     <body>
-	<h1 class="title cyan">Antoine Laurent</h1>
-    <aside>
-        <p class=ba>(Website in construction)</p>
-        <p class="im"><img alt="antoine" id="borderimg" src="images/output_VhFkRH.gif"></p>
-        <p>I am currently a PhD student at <a href="https://uqam.ca/">Université du Québec à
-            Montréal</a> (Canada) supervised by  <a
-            href="https://sebastiengambs.openum.ca/">Sébastien Gambs</a> (<a
-        href="https://legalia.uqam.ca/">LEGALIA</a>) and <a
-        href="http://homepages.laas.fr/mkilliji/MOK_Home/Marc-Olivier_Killijian.html">Marc-Olivier
-    Kilijian</a> (<a href="https://www.laas.fr/public/">LAAS-CNRS</a>).</p>
-        <p class="b">To write</p>
-	</aside>
-	<aside>
-	    <h2 class="subtitle pink">Contact</h2>
-	    <p>You can reach me at <a href="mailto:laurent.antoine@courrier.uqam.ca">laurent.antoine@courrier.uqam.ca</a></p>
-	</aside>
-	<aside>
-	    <h2 class="subtitle yellish">Links</h2>
-	    <p>
-	        <a href="blog/">Blog</a> ·
-	        <a href="wishlist.html">Wishlist</a> ·
-	        <a href="cv.pdf">CV <small>[pdf]</small></a>
-	    </p>
-	</aside>
+        <header class="site-header">
+            <p class="eyebrow">Montréal, Canada</p>
+            <h1 class="title cyan">Antoine Laurent</h1>
+            <p class="tagline">Data engineer, urban-data enthusiast, and everyday coffee fan.</p>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a href="#about">About</a>
+                <a href="#latest">Latest</a>
+                <a href="#wishlist">Wishlist</a>
+                <a href="#contact">Contact</a>
+                <a href="cv.pdf">CV <small>[pdf]</small></a>
+            </nav>
+        </header>
+
+        <main>
+            <section id="about" class="section" aria-labelledby="about-title">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">A little introduction</p>
+                        <h2 id="about-title" class="subtitle springgreen">About</h2>
+                    </div>
+                </div>
+                <p class="lead">Hi, I’m Antoine. I’m a data engineer based in Montréal, working with Python, data pipelines, and mobility and geospatial data.</p>
+                <p>I care about privacy, useful information, and making cities work a little better for the people in them. Outside of work, I like bicycles, urban infrastructure, training, and a good cup of coffee.</p>
+                <ul class="interests" aria-label="Things I enjoy">
+                    <li>Bicycles</li>
+                    <li>Urban infrastructure</li>
+                    <li>Training</li>
+                    <li>Coffee</li>
+                </ul>
+            </section>
+
+            <section id="latest" class="section" aria-labelledby="latest-title">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">Notes from the city</p>
+                        <h2 id="latest-title" class="subtitle pink">Latest</h2>
+                    </div>
+                    <a class="text-link" href="blog/">All posts <span aria-hidden="true">→</span></a>
+                </div>
+                <article class="post-card">
+                    <p class="post-date"><time datetime="2025-02-09">February 9, 2025</time></p>
+                    <h3><a href="blogs/stationnement/stationnement_laurier.html">Stationnement à Laurier</a></h3>
+                    <p>Exploring how Montréal’s parking signs and open street data shape the way the curb is used.</p>
+                    <a class="text-link" href="blogs/stationnement/stationnement_laurier.html">Read the post <span aria-hidden="true">→</span></a>
+                </article>
+            </section>
+
+            <section id="wishlist" class="section" aria-labelledby="wishlist-title">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">A few good things</p>
+                        <h2 id="wishlist-title" class="subtitle yellish">Wishlist</h2>
+                    </div>
+                    <a class="text-link" href="wishlist.html">Full wishlist <span aria-hidden="true">→</span></a>
+                </div>
+                <p class="section-intro">Small wishes that make room for the things I love.</p>
+                <ul class="wishlist-list">
+                    <li class="wishlist-item">
+                        <span class="wishlist-number" aria-hidden="true">01</span>
+                        <div>
+                            <h3>A slower morning with great coffee</h3>
+                            <p>A good cup, and time to enjoy it.</p>
+                        </div>
+                    </li>
+                    <li class="wishlist-item">
+                        <span class="wishlist-number" aria-hidden="true">02</span>
+                        <div>
+                            <h3>A new bike route to explore</h3>
+                            <p>Somewhere interesting, best discovered by bicycle.</p>
+                        </div>
+                    </li>
+                    <li class="wishlist-item">
+                        <span class="wishlist-number" aria-hidden="true">03</span>
+                        <div>
+                            <h3>A book about cities and public space</h3>
+                            <p>For thinking about urban infrastructure differently.</p>
+                        </div>
+                    </li>
+                    <li class="wishlist-item">
+                        <span class="wishlist-number" aria-hidden="true">04</span>
+                        <div>
+                            <h3>A little more time for training</h3>
+                            <p>And the energy to enjoy every session.</p>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+            <section id="contact" class="section contact" aria-labelledby="contact-title">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">Say hello</p>
+                        <h2 id="contact-title" class="subtitle orchid">Contact</h2>
+                    </div>
+                </div>
+                <p>You can reach me at <a href="mailto:antoine@famille-laurent.com">antoine@famille-laurent.com</a>.</p>
+                <p class="social-links">
+                    <a href="https://www.linkedin.com/in/antoine-laurent-105300164/">LinkedIn</a>
+                    <span aria-hidden="true">·</span>
+                    <a href="https://www.github.com/alaurent34">GitHub</a>
+                    <span aria-hidden="true">·</span>
+                    <a href="cv.pdf">CV <small>[pdf]</small></a>
+                </p>
+            </section>
+        </main>
+
+        <footer id="footer">
+            <p>Thanks for stopping by.</p>
+        </footer>
     </body>
 </html>
