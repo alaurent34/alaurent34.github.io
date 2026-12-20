@@ -1,0 +1,14 @@
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Compiled CV inside the source folder
+# (commit the final PDF as cv.pdf at the repo root instead)
+cv_antoine_laurent/main.pdf
+
+# XDV intermediate
+*.xdv
