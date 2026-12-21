@@ -3,58 +3,92 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <meta name="description" content="A few things Antoine Laurent is hoping for.">
+        <meta name="description" content="A few things Antoine Laurent would love for his birthday or Christmas.">
         <title>Wishlist — Antoine Laurent</title>
-        <link href="https://fonts.googleapis.com/css?family=Karla%7CRubik:700" rel="stylesheet">
         <link rel="stylesheet" href="assets/style.css">
     </head>
     <body>
+        <p><a href="index.html">← Home</a></p>
         <header class="site-header">
-            <p class="eyebrow">A few good things</p>
+            <p class="eyebrow">For birthdays, Christmas &amp; other excuses</p>
             <h1 class="title cyan">Wishlist</h1>
-            <p class="tagline">Small wishes that make room for the things I love.</p>
-            <nav class="site-nav" aria-label="Main navigation">
-                <a href="index.html">← Home</a>
-                <a href="index.html#about">About</a>
-                <a href="index.html#latest">Latest</a>
-            </nav>
+            <p class="tagline">A few things I’d genuinely love. If you’re shopping for me, this is a good place to start.</p>
         </header>
         <main>
-            <section class="section" aria-label="Wishlist items">
-                <ul class="wishlist-list">
-                    <li class="wishlist-item">
-                        <span class="wishlist-number" aria-hidden="true">01</span>
-                        <div>
-                            <h3>A slower morning with great coffee</h3>
-                            <p>A good cup, and time to enjoy it.</p>
-                        </div>
+            <section class="section" aria-labelledby="gift-list-title">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">The gift list</p>
+                        <h2 id="gift-list-title" class="subtitle yellish">A few good things</h2>
+                    </div>
+                </div>
+                <p class="section-intro">Six things, with local images.</p>
+                <ul class="wishlist-grid">
+                    <li id="red-crocs">
+                        <article class="wishlist-card">
+                            <img class="wishlist-card-image" src="images/wishlist/red-crocs.png" alt="Red Crocs" loading="lazy" decoding="async">
+                            <div class="wishlist-card-body">
+                                <p class="wishlist-category">Footwear</p>
+                                <h3>Red Crocs</h3>
+                                <p>The classic red pair: comfortable, bright, and very much me.</p>
+                            </div>
+                        </article>
                     </li>
-                    <li class="wishlist-item">
-                        <span class="wishlist-number" aria-hidden="true">02</span>
-                        <div>
-                            <h3>A new bike route to explore</h3>
-                            <p>Somewhere interesting, best discovered by bicycle.</p>
-                        </div>
+                    <li id="dinner-cookbook">
+                        <article class="wishlist-card">
+                            <img class="wishlist-card-image" src="images/wishlist/dinner.png" alt="Dinner by Meera Sodha cookbook" loading="lazy" decoding="async">
+                            <div class="wishlist-card-body">
+                                <p class="wishlist-category">Cookbook</p>
+                                <h3>Dinner by Meera Sodha</h3>
+                                <p>120 vegan and vegetarian recipes for the most important meal. Plenty of good ideas for dinner.</p>
+                            </div>
+                        </article>
                     </li>
-                    <li class="wishlist-item">
-                        <span class="wishlist-number" aria-hidden="true">03</span>
-                        <div>
-                            <h3>A book about cities and public space</h3>
-                            <p>For thinking about urban infrastructure differently.</p>
-                        </div>
+                    <li id="mont-saint-michel-jacket">
+                        <article class="wishlist-card">
+                            <img class="wishlist-card-image" src="images/wishlist/jacket.png" alt="Blue Le Mont Saint Michel work jacket" loading="lazy" decoding="async">
+                            <div class="wishlist-card-body">
+                                <p class="wishlist-category">Workwear</p>
+                                <h3>Le Mont Saint Michel work jacket</h3>
+                                <p>The blue moleskin cotton version: sturdy, useful, and not black or white.</p>
+                            </div>
+                        </article>
                     </li>
-                    <li class="wishlist-item">
-                        <span class="wishlist-number" aria-hidden="true">04</span>
-                        <div>
-                            <h3>A little more time for training</h3>
-                            <p>And the energy to enjoy every session.</p>
-                        </div>
+                    <li id="chevaliere-ring">
+                        <article class="wishlist-card">
+                            <img class="wishlist-card-image" src="images/wishlist/ring.png" alt="Rings in general" loading="lazy" decoding="async">
+                            <div class="wishlist-card-body">
+                                <p class="wishlist-category">Jewellery</p>
+                                <h3>Rings in general</h3>
+                                <p>A white-gold signet ring with a clean, understated design.</p>
+                            </div>
+                        </article>
+                    </li>
+                    <li id="lays-socks">
+                        <article class="wishlist-card">
+                            <img class="wishlist-card-image" src="images/wishlist/socks.png" alt="Lay’s Original crew socks two-pack" loading="lazy" decoding="async">
+                            <div class="wishlist-card-body">
+                                <p class="wishlist-category">Socks</p>
+                                <h3>Lay’s Original crew socks 2-pack</h3>
+                                <p>Two pairs of Lay’s-themed crew socks in collectible packaging.</p>
+                            </div>
+                        </article>
+                    </li>
+                    <li id="jibbitz-charms">
+                        <article class="wishlist-card">
+                            <img class="wishlist-card-image" src="images/wishlist/jibbitz.png" alt="Jibbitz charms for Crocs" loading="lazy" decoding="async">
+                            <div class="wishlist-card-body">
+                                <p class="wishlist-category">Crocs accessories</p>
+                                <h3>Jibbitz charms</h3>
+                                <p>The little charms that fit into Crocs holes and make the pair your own.</p>
+                            </div>
+                        </article>
                     </li>
                 </ul>
             </section>
         </main>
         <footer id="footer">
-            <p><a href="index.html">← Back to the homepage</a></p>
+            <p>Product images are stored locally.</p>
         </footer>
     </body>
 </html>
