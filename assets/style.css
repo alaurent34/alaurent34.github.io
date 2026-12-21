@@ -354,6 +354,10 @@ main {
 }
 
 /* Org-generated posts retain their exported markup and MathJax setup. */
+.blog-post-content {
+    min-width: 0;
+}
+
 .blog-post-content #content {
     max-width: none;
     margin: 0;
@@ -413,6 +417,7 @@ main {
 
 .blog-post-content pre {
     padding: 1rem;
+    overflow-x: auto;
     background: #f5f7f8;
     border: 1px solid var(--line);
     border-radius: 0.6rem;
