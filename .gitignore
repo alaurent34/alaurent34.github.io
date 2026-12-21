@@ -6,9 +6,11 @@
 *.fdb_latexmk
 *.synctex.gz
 
-# Compiled CV inside the source folder
-# (commit the final PDF as cv.pdf at the repo root instead)
+# Compiled CVs inside the source folder
+# (commit the final English PDF as cv.pdf at the repo root instead)
 cv_antoine_laurent/main.pdf
+cv_antoine_laurent/main_en.pdf
+cv_antoine_laurent/main_fr.pdf
 
 # XDV intermediate
 *.xdv

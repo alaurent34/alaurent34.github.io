@@ -1,0 +1,89 @@
+\documentclass{muratcan_cv}
+
+\setname{\huge Antoine}{Laurent\\ \large{Data \& AI Engineer}}
+\setaddress{Montréal/Canada}
+\setmobile{(438) 921-1701}
+\setmail{antoine@famille-laurent.com}
+\setposition{Data \& AI Engineer} %ignored for now
+\setlinkedinaccount{https://www.linkedin.com/in/antoine-laurent-105300164/}
+\setgithubaccount{https://www.github.com/alaurent34}
+\setthemecolor{CornflowerBlue}
+
+\begin{document}
+\headerview
+\vspace{1ex}
+
+% Summary
+\par\noindent{\footnotesize Lead data engineer (6 years of experience): ETL pipelines, production Python services and
+generative AI applications (RAG, LangGraph agents) delivered in industry. I lead a team of 3. Distinctive
+expertise in geospatial and mobility data and in data privacy (MSc in Computer Science at UQAM, thesis awarded
+the jury's congratulations).\par}
+
+\section{Experience}
+    %
+    \datedexperience{Lead Data Engineer \& Team Lead - GIRO}{Jul. 2026 - Present}
+    \explanationdetail{
+     \coloredbullet\ Lead a team of \textbf{3 engineers}.
+     \\
+     \coloredbullet\ Migrated a monolithic Python application to \textbf{microservices} (Docker, Azure DevOps):
+     each service now ships more often than the former application did, and bugs are fixed faster.
+     \\
+     \coloredbullet\ Designing a collection and storage platform for \textbf{multi-city GTFS and GTFS-RT}
+     feeds (Dagster, custom collector): in development.
+     \\
+     \coloredbullet\ Trained teams on Python, microservices, testing, continuous integration and DevOps.
+    }
+    %
+    \datedexperience{Lead Data Engineer - GIRO}{May 2025 - Jun. 2026}
+    \explanationdetail{
+     \coloredbullet\ Designed and built a \textbf{RAG} system over \textbf{10,000 documents} of official software
+     documentation (PostgreSQL, Cohere embeddings, GPT LLM), evaluated with DeepEval on a golden dataset.
+     \\
+     \coloredbullet\ Built and shipped AI agents (LangGraph, FastAPI) and ETL pipelines, fully tested.
+     \\
+     \coloredbullet\ Processed \textbf{20\,GB} of GPS data from a postal company, correcting the modelling of its routes.
+    }
+    %
+    \datedexperience{Mobility Data Advisor - Sustainable Mobility Agency}{Jun. 2022 - Apr. 2025}
+    \explanationdetail{
+     \coloredbullet\ Lead developer of the geospatial processing of licence plate readings
+     (\textbf{4 camera-equipped vehicles}, 10,000+ plates per day).
+     \\
+     \coloredbullet\ Quality control of data collection technologies: field tests and accuracy measurement.
+     \\
+     \coloredbullet\ Built a parking analysis service for city boroughs, modelling occupancy by hour, day and
+     sector and the impact of removing spaces. The analyses supported the construction of
+     \textbf{bike paths} in several neighbourhoods.
+    }
+    %
+    \datedexperience{IT Analyst - Sustainable Mobility Agency}{2020 - Jun. 2022}
+    \explanationdetail{
+     \coloredbullet\ ETL for payment terminal transactions (SQL Server) and geographic data visualisations.
+     \\
+     \coloredbullet\ Followed the personal data protection mandate (\textbf{Quebec Law 25}).
+    }
+    %
+    \datedexperience{Research \& Teaching Assistant - UQAM}{2018 - 2021}
+    \explanationdetail{
+     \coloredbullet\ Research: privacy risks in Montréal open data, time series and geographic clustering,
+     submission analysis platform (Python, Docker, Redis).
+     \\
+     \coloredbullet\ Teaching: computer security (INF4471, INF8750) and computing and society (INM600).
+    }
+    %
+\section{Education}
+    \datedexperience{MSc in Computer Science - Université du Québec à Montréal (UQAM)}{Graduated 2021}
+    \explanationdetail{
+     \coloredbullet\ Thesis ``Anonymisation and inference attacks on mobility data'', awarded the
+     \textbf{jury's congratulations}. Supervisors: S. Gambs, M.-O. Killijian.
+    }
+    \datedexperience{BSc in Computer Science - Université de Montpellier}{2013 - 2016 / France}
+
+\section{Skills}
+    \newcommand{\skillone}{\createskill{Domains}{Data engineering \cpshalf Generative AI (RAG, agents) \cpshalf Geospatial data \cpshalf Data privacy}}
+    \newcommand{\skilltwo}{\createskill{Data}{Airflow \cpshalf Dagster \cpshalf dbt \cpshalf PostgreSQL \cpshalf PostGIS \cpshalf SQL Server \cpshalf RabbitMQ \cpshalf (geo)pandas \cpshalf Grafana}}
+    \newcommand{\skillthree}{\createskill{AI}{LangGraph \cpshalf Cohere embeddings \cpshalf LLMs (GPT) \cpshalf RAG \cpshalf DeepEval \cpshalf FastAPI \cpshalf scikit-learn}}
+    \newcommand{\skillfour}{\createskill{Languages \& tools}{\textbf{\emph{Experienced:}} \ \ Python \cpshalf SQL \cpshalf Bash \ \ \textbf{\emph{Familiar:}} \ \ Java \ \ \textbf{\emph{Tools:}} \ \ Docker \cpshalf Azure DevOps (CI/CD) \cpshalf Git \cpshalf Linux}}
+    \newcommand{\skillfive}{\createskill{Spoken languages}{\textbf{\emph{Native:}} \ \ French \ \ \textbf{\emph{Fluent:}} \ \ English \ \ \textbf{\emph{Intermediate (B2):}} \ \ Spanish}}
+    \createskills{\skillone, \skilltwo, \skillthree, \skillfour, \skillfive}
+\end{document}

@@ -1,0 +1,91 @@
+\documentclass{muratcan_cv}
+
+\setname{\huge Antoine}{Laurent\\ \large{Ingénieur de données \& IA}}
+\setaddress{Montréal/Canada}
+\setmobile{(438) 921-1701}
+\setmail{antoine@famille-laurent.com}
+\setposition{Ingénieur de données \& IA} %ignored for now
+\setlinkedinaccount{https://www.linkedin.com/in/antoine-laurent-105300164/}
+\setgithubaccount{https://www.github.com/alaurent34}
+\setthemecolor{CornflowerBlue}
+
+\begin{document}
+\headerview
+\vspace{1ex}
+
+% Résumé
+\par\noindent{\footnotesize Ingénieur de données principal (6 ans d'expérience) : pipelines ETL, services Python en
+production et applications d'IA générative (RAG, agents LangGraph) livrées en entreprise. J'encadre une équipe
+de 3 personnes. Expertise distinctive en données géospatiales et de mobilité, et en protection de la vie privée
+(maîtrise en informatique à l'UQAM, mémoire avec félicitations du jury).\par}
+
+\section{Expériences}
+    %
+    \datedexperience{Ingénieur de données principal \& chef d'équipe - GIRO}{Juil. 2026 - Aujourd'hui}
+    \explanationdetail{
+     \coloredbullet\ Encadrement d'une équipe de \textbf{3 personnes}.
+     \\
+     \coloredbullet\ Migration d'une application Python monolithique vers des \textbf{microservices} (Docker,
+     Azure DevOps) : livraisons plus fréquentes que l'ancienne application et correction des bogues plus rapide.
+     \\
+     \coloredbullet\ Conception d'une plateforme de collecte et de stockage de flux \textbf{GTFS et GTFS-RT
+     multi-villes} (Dagster, collecteur sur mesure) : en développement.
+     \\
+     \coloredbullet\ Formation des équipes : Python, microservices, tests, intégration continue et DevOps.
+    }
+    %
+    \datedexperience{Ingénieur de données principal - GIRO}{Mai 2025 - Juin 2026}
+    \explanationdetail{
+     \coloredbullet\ Système \textbf{RAG} sur \textbf{10\,000 documents} de documentation logicielle officielle :
+     conception et développement (PostgreSQL, embeddings Cohere, LLM GPT), évalué avec DeepEval
+     sur un jeu de données de référence.
+     \\
+     \coloredbullet\ Agents d'IA (LangGraph, FastAPI) et pipelines ETL, testés et mis en production.
+     \\
+     \coloredbullet\ Traitement de \textbf{20\,Go} de données GPS d'une entreprise postale : correction de la
+     modélisation de ses tournées.
+    }
+    %
+    \datedexperience{Conseiller, données de mobilité - Agence de mobilité durable}{Juin 2022 - Avr. 2025}
+    \explanationdetail{
+     \coloredbullet\ Développeur principal du traitement géospatial de la lecture de plaques d'immatriculation
+     (\textbf{4 véhicules équipés de caméras}, plus de 10\,000 plaques par jour).
+     \\
+     \coloredbullet\ Contrôle qualité des technologies de collecte : tests terrain et mesure de la précision.
+     \\
+     \coloredbullet\ Service d'analyse du stationnement pour les arrondissements : modélisation du taux
+     d'occupation par heure, jour et secteur, et de l'impact de la suppression de places. Ces analyses ont
+     servi à l'implantation de \textbf{pistes cyclables} dans plusieurs quartiers.
+    }
+    %
+    \datedexperience{Analyste TI - Agence de mobilité durable}{2020 - Juin 2022}
+    \explanationdetail{
+     \coloredbullet\ ETL des transactions des bornes de paiement (SQL Server) et visualisations géographiques.
+     \\
+     \coloredbullet\ Mandat de conformité à la protection des renseignements personnels (\textbf{loi 25}).
+    }
+    %
+    \datedexperience{Assistant de recherche et d'enseignement - UQAM}{2018 - 2021}
+    \explanationdetail{
+     \coloredbullet\ Recherche : risques pour la vie privée dans les données ouvertes de Montréal, clustering de
+     séries temporelles et géographiques, plateforme d'analyse de soumissions (Python, Docker, Redis).
+     \\
+     \coloredbullet\ Enseignement : sécurité informatique (INF4471, INF8750) et informatique et société (INM600).
+    }
+    %
+\section{Scolarité}
+    \datedexperience{Maîtrise en informatique - Université du Québec à Montréal (UQAM)}{Diplômé en 2021}
+    \explanationdetail{
+     \coloredbullet\ Mémoire « Anonymisation et attaques par inférences sur des données de mobilité »,
+     \textbf{félicitations du jury}. Directeurs : S. Gambs, M.-O. Killijian.
+    }
+    \datedexperience{Baccalauréat en informatique - Université de Montpellier}{2013 - 2016 / France}
+
+\section{Compétences}
+    \newcommand{\skillone}{\createskill{Domaines}{Ingénierie de données \cpshalf IA générative (RAG, agents) \cpshalf Données géospatiales \cpshalf Confidentialité des données}}
+    \newcommand{\skilltwo}{\createskill{Données}{Airflow \cpshalf Dagster \cpshalf dbt \cpshalf PostgreSQL \cpshalf PostGIS \cpshalf SQL Server \cpshalf RabbitMQ \cpshalf (geo)pandas \cpshalf Grafana}}
+    \newcommand{\skillthree}{\createskill{IA}{LangGraph \cpshalf Embeddings Cohere \cpshalf LLM (GPT) \cpshalf RAG \cpshalf DeepEval \cpshalf FastAPI \cpshalf scikit-learn}}
+    \newcommand{\skillfour}{\createskill{Langages \& outils}{\textbf{\emph{Expérimenté:}} \ \ Python \cpshalf SQL \cpshalf Bash \ \ \textbf{\emph{Familier:}} \ \ Java \ \ \textbf{\emph{Outils:}} \ \ Docker \cpshalf Azure DevOps (CI/CD) \cpshalf Git \cpshalf Linux}}
+    \newcommand{\skillfive}{\createskill{Langues}{\textbf{\emph{Maternelle:}} \ \ Français \ \ \textbf{\emph{Courant:}} \ \ Anglais \ \ \textbf{\emph{Intermédiaire (B2):}} \ \ Espagnol}}
+    \createskills{\skillone, \skilltwo, \skillthree, \skillfour, \skillfive}
+\end{document}
