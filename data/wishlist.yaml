@@ -1,0 +1,63 @@
+# Wishlist items rendered on the homepage (first 3 unreceived) and /wishlist/.
+# Images live in assets/images/wishlist/ and are converted to WebP at build time.
+# Set `received: true` once you get an item.
+
+items:
+  - id: dinner-cookbook
+    name: Dinner by Meera Sodha
+    category: Cookbook
+    image: images/wishlist/dinner.png
+    alt: Dinner by Meera Sodha cookbook
+    blurb: Meera never disapointed me.
+
+  - id: mont-saint-michel-jacket
+    name: Le Mont Saint Michel work jacket
+    category: Workwear
+    image: images/wishlist/jacket.png
+    alt: Blue Le Mont Saint Michel work jacket
+    blurb: Pick any color, (not to dark, not to light, maybe ask me).
+
+  - id: lays-socks
+    name: Potato chips socks
+    category: Socks
+    image: images/wishlist/socks.png
+    alt: Potato chips socks
+    blurb: I like my socks as i like my snacks, in pairs.
+
+  - id: le-braquet
+    name: Anything on Le Braquet shop
+    category: Cycling apparel
+    image: images/wishlist/le-braquet.jpg
+    alt: Le Braquet Cycling Club
+    blurb: I will wear anything on this shop, from socks to bib.
+
+  - id: coffee
+    name: Your local co-fermented coffee
+    category: Coffee
+    image: images/wishlist/coffee.png
+    alt: Co-fermented coffee beans
+    blurb: Any co-fermented coffee, or third wave.
+
+  - id: red-crocs
+    name: Red Crocs
+    category: Footwear
+    image: images/wishlist/red-crocs.png
+    alt: Red Crocs
+    blurb: To wear at home, outside or in a meeting room.
+    received: true
+
+  - id: chevaliere-ring
+    name: Put a ring on me
+    category: Jewellery
+    image: images/wishlist/ring.png
+    alt: Rings in general
+    blurb: A white-gold signet ring, silver one, or diamond, really i will take anything.
+    received: true
+
+  - id: jibbitz-charms
+    name: Jibbitz charms
+    category: Crocs accessories
+    image: images/wishlist/jibbitz.png
+    alt: Jibbitz charms for Crocs
+    blurb: Now you can decide how my crocs looks, chose wisely, with great power comes great responsibility.
+    received: true

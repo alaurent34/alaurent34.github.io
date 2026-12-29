@@ -74,6 +74,7 @@
         <a class="text-link" href="{{ .RelPermalink }}">Full wishlist <span aria-hidden="true">→</span></a>
         {{- end }}
     </div>
+    <p class="section-intro">A few things I’d genuinely love, with more on the full list.</p>
     <ul class="wishlist-list">
         {{- range $i, $item := first 3 (where .items "received" "ne" true) }}
         <li class="wishlist-item">

@@ -1,0 +1,39 @@
+{{ define "main" }}
+{{- $items := hugo.Data.wishlist.items -}}
+{{- $remaining := len (where $items "received" "ne" true) -}}
+{{- $received := len (where $items "received" true) -}}
+<section class="section" aria-labelledby="gift-list-title">
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">The gift list</p>
+            <h2 id="gift-list-title" class="subtitle yellish">A few good things</h2>
+        </div>
+    </div>
+    <p class="section-intro">{{ $remaining }} still to get, {{ $received }} already received.</p>
+    <ul class="wishlist-grid">
+        {{- range $item := $items }}
+        <li id="{{ $item.id }}"{{ if $item.received }} class="received"{{ end }}>
+            <article class="wishlist-card">
+                {{- with resources.Get $item.image }}
+                    {{- $img := .Fit "800x800 webp q85" }}
+                    <img class="wishlist-card-image" src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $item.alt | default $item.name }}" loading="lazy" decoding="async">
+                {{- end }}
+                <div class="wishlist-card-body">
+                    {{- if $item.received }}
+                    <span class="received-badge">Received</span>
+                    {{- end }}
+                    <p class="wishlist-category">{{ $item.category }}</p>
+                    <h3>{{ $item.name }}</h3>
+                    <p>{{ $item.blurb | markdownify }}</p>
+                </div>
+            </article>
+        </li>
+        {{- end }}
+    </ul>
+</section>
+{{ end }}
+
+{{ define "footer" }}
+<p>Product images are stored locally.</p>
+<p><a href="{{ site.Home.RelPermalink }}">← Back to the homepage</a></p>
+{{ end }}
