@@ -1,20 +1,12 @@
 # Builds the Hugo site and publishes it to GitHub Pages.
 #
-# Cut-over checklist (step 3 of the migration):
-#   1. Legacy pages (wishlist, parking post, recipes) are migrated to content/.
-#   2. Uncomment the `push` trigger below.
-#   3. Repo Settings > Pages > Build and deployment > Source: "GitHub Actions".
-#   4. Delete the legacy root files (index.html, wishlist.html, blog/, blogs/,
-#      recettes/, images/, cv.pdf, CNAME, .nojekyll).
-#
-# Until then the site keeps being served from the branch as-is, and this
-# workflow can only be started by hand (Actions tab > Run workflow).
+# In GitHub repo Settings > Pages > Build and deployment, set Source to "GitHub Actions".
 
 name: Deploy Hugo site
 
 on:
-  # push:
-  #   branches: [main]
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:

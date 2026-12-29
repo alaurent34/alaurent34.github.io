@@ -4,16 +4,13 @@
 #   main_XX.pdf         full version (with phone number), to send directly
 #   main_XX_public.pdf  web version (no phone number), built with \publicversion defined
 #
-# Usage: make        -> builds everything and copies the public English CV to the site
+# Usage: make        -> builds everything and copies the public English CV to ../static/cv.pdf
 #        make clean  -> removes LaTeX build artifacts
-#
-# The public CV is copied to ../static/cv.pdf (Hugo) and ../cv.pdf (legacy site).
-# Drop the ../cv.pdf copy once the site is served by Hugo.
 
 LATEXMK := latexmk -xelatex
 PUBLIC  := -usepretex='\def\publicversion{}'
 
-all: main_en.pdf main_fr.pdf main_en_public.pdf main_fr_public.pdf ../static/cv.pdf ../cv.pdf
+all: main_en.pdf main_fr.pdf main_en_public.pdf main_fr_public.pdf ../static/cv.pdf
 
 main_%.pdf: main_%.tex muratcan_cv.cls
 	$(LATEXMK) $<
@@ -21,7 +18,7 @@ main_%.pdf: main_%.tex muratcan_cv.cls
 main_%_public.pdf: main_%.tex muratcan_cv.cls
 	$(LATEXMK) -jobname=main_$*_public $(PUBLIC) $<
 
-../static/cv.pdf ../cv.pdf: main_en_public.pdf
+../static/cv.pdf: main_en_public.pdf
 	mkdir -p $(dir $@)
 	cp $< $@
 
