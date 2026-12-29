@@ -1,0 +1,67 @@
+# Builds the Hugo site and publishes it to GitHub Pages.
+#
+# Cut-over checklist (step 3 of the migration):
+#   1. Legacy pages (wishlist, parking post, recipes) are migrated to content/.
+#   2. Uncomment the `push` trigger below.
+#   3. Repo Settings > Pages > Build and deployment > Source: "GitHub Actions".
+#   4. Delete the legacy root files (index.html, wishlist.html, blog/, blogs/,
+#      recettes/, images/, cv.pdf, CNAME, .nojekyll).
+#
+# Until then the site keeps being served from the branch as-is, and this
+# workflow can only be started by hand (Actions tab > Run workflow).
+
+name: Deploy Hugo site
+
+on:
+  # push:
+  #   branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      HUGO_VERSION: 0.173.2
+    steps:
+      - name: Install Hugo
+        run: |
+          curl -sSL -o "${{ runner.temp }}/hugo.deb" \
+            "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.deb"
+          sudo dpkg -i "${{ runner.temp }}/hugo.deb"
+
+      - uses: actions/checkout@v4
+
+      - id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Build
+        env:
+          HUGO_ENVIRONMENT: production
+        run: hugo --gc --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
