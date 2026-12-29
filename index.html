@@ -83,22 +83,22 @@
                     <li class="wishlist-item">
                         <span class="wishlist-number" aria-hidden="true">01</span>
                         <div>
-                            <h3><a href="wishlist.html#red-crocs">Red Crocs</a></h3>
-                            <p>The classic red pair.</p>
-                        </div>
-                    </li>
-                    <li class="wishlist-item">
-                        <span class="wishlist-number" aria-hidden="true">02</span>
-                        <div>
                             <h3><a href="wishlist.html#dinner-cookbook">Dinner by Meera Sodha</a></h3>
                             <p>120 vegan and vegetarian recipes for dinner.</p>
                         </div>
                     </li>
                     <li class="wishlist-item">
-                        <span class="wishlist-number" aria-hidden="true">03</span>
+                        <span class="wishlist-number" aria-hidden="true">02</span>
                         <div>
                             <h3><a href="wishlist.html#mont-saint-michel-jacket">Blue Le Mont Saint Michel work jacket</a></h3>
                             <p>The blue moleskin cotton version.</p>
+                        </div>
+                    </li>
+                    <li class="wishlist-item">
+                        <span class="wishlist-number" aria-hidden="true">03</span>
+                        <div>
+                            <h3><a href="wishlist.html#lays-socks">Potato chips socks</a></h3>
+                            <p>I like my socks as i like my snacks, in pairs.</p>
                         </div>
                     </li>
                 </ul>
@@ -111,7 +111,17 @@
                         <h2 id="contact-title" class="subtitle orchid">Contact</h2>
                     </div>
                 </div>
-                <p>You can reach me at <a href="mailto:antoine@famille-laurent.com">antoine at famille-laurent dot com</a>.</p>
+                <p>You can reach me at <span id="contact-email" data-u="antoine" data-d="famille-laurent.com">antoine at famille-laurent dot com</span>.</p>
+                <script>
+                (function () {
+                    var el = document.getElementById('contact-email');
+                    el.addEventListener('click', function () {
+                        window.location.href = 'mail' + 'to:' + el.dataset.u + '@' + el.dataset.d;
+                    });
+                    el.style.cursor = 'pointer';
+                    el.style.textDecoration = 'underline';
+                })();
+                </script>
                 <p class="social-links">
                     <a href="https://www.linkedin.com/in/antoine-laurent-105300164/">LinkedIn</a>
                     <span aria-hidden="true">·</span>
