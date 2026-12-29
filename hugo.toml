@@ -34,7 +34,7 @@ enableRobotsTXT = true
   cv = "cv.pdf"
   cv_fr = "cv_fr.pdf"
   github = "https://www.github.com/alaurent34"
-  linkedin = "https://www.linkedin.com/in/antoine-laurent-105300164/"
+  linkedin = "https://www.linkedin.com/in/antoine-laurent-dev/"
   # Assembled in JavaScript so the address isn't sitting in the HTML for scrapers.
   [params.email]
     user = "antoine"

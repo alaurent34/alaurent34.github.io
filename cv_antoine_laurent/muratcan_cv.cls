@@ -79,7 +79,7 @@
 %contactsubviews
 
 
-\newcommand{\githubview}{\href{\@linkedinaccount}{\faLinkedinSquare\ \footnotesize antoine-laurent-105300164}}
+\newcommand{\githubview}{\href{\@linkedinaccount}{\faLinkedinSquare\ \footnotesize antoine-laurent-dev}}
 \newcommand{\linkedinview}{\href{\@githubaccount}{\faGithubSquare\ \footnotesize alaurent34}}
 
 \newcommand{\name}{%
