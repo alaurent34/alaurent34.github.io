@@ -32,6 +32,7 @@ enableRobotsTXT = true
   tagline = "Data engineer, urban-data enthusiast, and everyday coffee fan."
   jobTitle = "Data Engineer"
   cv = "cv.pdf"
+  cv_fr = "cv_fr.pdf"
   github = "https://www.github.com/alaurent34"
   linkedin = "https://www.linkedin.com/in/antoine-laurent-105300164/"
   # Assembled in JavaScript so the address isn't sitting in the HTML for scrapers.

@@ -14,7 +14,11 @@
 <p class="social-links">
     {{- with site.Params.linkedin }}<a href="{{ . }}">LinkedIn</a><span aria-hidden="true">·</span>{{ end }}
     {{- with site.Params.github }}<a href="{{ . }}">GitHub</a><span aria-hidden="true">·</span>{{ end }}
-    <a href="{{ site.Params.cv | relURL }}">CV</a>
+    <a href="{{ site.Params.cv | relURL }}">CV (EN)</a>
+    {{- with site.Params.cv_fr }}
+    <span aria-hidden="true">·</span>
+    <a href="{{ . | relURL }}">CV (FR)</a>
+    {{- end }}
     <span aria-hidden="true">·</span>
     <a href="{{ with site.Home.OutputFormats.Get "rss" }}{{ .RelPermalink }}{{ end }}">RSS</a>
 </p>

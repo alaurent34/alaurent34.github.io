@@ -26,7 +26,10 @@
         <a href="#wishlist">Wishlist</a>
         {{- end }}
         <a href="#contact">Contact</a>
-        <a href="{{ site.Params.cv | relURL }}">CV</a>
+        <a href="{{ site.Params.cv | relURL }}">CV (EN)</a>
+        {{- with site.Params.cv_fr }}
+        <a href="{{ . | relURL }}">CV (FR)</a>
+        {{- end }}
     </nav>
 </header>
 {{ end }}

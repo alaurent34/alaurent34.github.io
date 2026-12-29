@@ -8,7 +8,7 @@
 *.xdv
 
 # Compiled CVs inside the source folder
-# (`make` copies the public English PDF to static/cv.pdf, which is committed)
+# (`make` copies the public EN/FR PDFs to static/cv.pdf and static/cv_fr.pdf, which are committed)
 cv_antoine_laurent/*.pdf
 
 # Hugo
