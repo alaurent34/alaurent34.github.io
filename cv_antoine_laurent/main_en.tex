@@ -2,7 +2,7 @@
 
 \setname{\huge Antoine}{Laurent\\ \large{Data \& AI Engineer}}
 \setaddress{Montréal/Canada}
-\setmobile{(438) 921-1701}
+\ifdefined\publicversion\else\setmobile{(438) 921-1701}\fi % omitted from the web PDF
 \setmail{antoine@famille-laurent.com}
 \setposition{Data \& AI Engineer} %ignored for now
 \setlinkedinaccount{https://www.linkedin.com/in/antoine-laurent-105300164/}
@@ -83,7 +83,8 @@ the jury's congratulations).\par}
     \newcommand{\skillone}{\createskill{Domains}{Data engineering \cpshalf Generative AI (RAG, agents) \cpshalf Geospatial data \cpshalf Data privacy}}
     \newcommand{\skilltwo}{\createskill{Data}{Airflow \cpshalf Dagster \cpshalf dbt \cpshalf PostgreSQL \cpshalf PostGIS \cpshalf SQL Server \cpshalf RabbitMQ \cpshalf (geo)pandas \cpshalf Grafana}}
     \newcommand{\skillthree}{\createskill{AI}{LangGraph \cpshalf Cohere embeddings \cpshalf LLMs (GPT) \cpshalf RAG \cpshalf DeepEval \cpshalf FastAPI \cpshalf scikit-learn}}
-    \newcommand{\skillfour}{\createskill{Languages \& tools}{\textbf{\emph{Experienced:}} \ \ Python \cpshalf SQL \cpshalf Bash \ \ \textbf{\emph{Familiar:}} \ \ Java \ \ \textbf{\emph{Tools:}} \ \ Docker \cpshalf Azure DevOps (CI/CD) \cpshalf Git \cpshalf Linux}}
-    \newcommand{\skillfive}{\createskill{Spoken languages}{\textbf{\emph{Native:}} \ \ French \ \ \textbf{\emph{Fluent:}} \ \ English \ \ \textbf{\emph{Intermediate (B2):}} \ \ Spanish}}
-    \createskills{\skillone, \skilltwo, \skillthree, \skillfour, \skillfive}
+    \newcommand{\skillfour}{\createskill{Languages}{\textbf{\emph{Experienced:}} \ \ Python \cpshalf SQL \cpshalf Bash \ \ \textbf{\emph{Familiar:}} \ \ Java}}
+    \newcommand{\skillfive}{\createskill{Tools}{Docker \cpshalf Azure DevOps (CI/CD) \cpshalf Git \cpshalf Linux}}
+    \newcommand{\skillsix}{\createskill{Spoken languages}{\textbf{\emph{Native:}} \ \ French \ \ \textbf{\emph{Fluent:}} \ \ English \ \ \textbf{\emph{Intermediate (B2):}} \ \ Spanish}}
+    \createskills{\skillone, \skilltwo, \skillthree, \skillfour, \skillfive, \skillsix}
 \end{document}

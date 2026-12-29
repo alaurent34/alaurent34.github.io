@@ -5,12 +5,8 @@
 *.fls
 *.fdb_latexmk
 *.synctex.gz
+*.xdv
 
 # Compiled CVs inside the source folder
-# (commit the final English PDF as cv.pdf at the repo root instead)
-cv_antoine_laurent/main.pdf
-cv_antoine_laurent/main_en.pdf
-cv_antoine_laurent/main_fr.pdf
-
-# XDV intermediate
-*.xdv
+# (`make` copies the public English PDF to static/cv.pdf, which is committed)
+cv_antoine_laurent/*.pdf

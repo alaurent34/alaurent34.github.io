@@ -20,6 +20,7 @@
 \RequirePackage{ifthen}
 \RequirePackage{lipsum}
 \RequirePackage{array}
+\RequirePackage{tabularx}
 \pagestyle{empty}
 
 %Setup
@@ -27,6 +28,7 @@
 \newcommand*{\setname}[2]{\def\@firstname{#1}\def\@lastname{#2}}
 \newcommand*{\setaddress}[1]{\def\@address{#1}}
 \newcommand*{\setmobile}[1]{\def\@mobile{#1}}
+\def\@mobile{} % optional: left empty in the public (web) build
 \newcommand*{\setposition}[1]{\def\@position{#1}}
 \newcommand*{\setmail}[1]{\def\@mail{#1}}
 \newcommand*{\setthemecolor}[1]{\def\@themecolor{#1}}
@@ -85,7 +87,7 @@
 }
 
 \newcommand{\contact}{%
-        {\small \@address  \cps \@mobile \\ \@mail%
+        {\small \@address\ifx\@mobile\@empty\else\cps \@mobile\fi \\ \@mail%
         \\%
         \githubview \\ \linkedinview \\
         } %
@@ -115,7 +117,7 @@ Position: & \@claimedposition \\
 %colorfulpipeseperator
 
 \newcommand{\cps}{{\color{\@themecolor} \quad\textbar\quad}}
-\newcommand{\cpshalf}{{\color{\@themecolor} \hspace{0.2em}\textbar\hspace{0.2em}}}
+\newcommand{\cpshalf}{\unskip\kern 0.25em{\color{\@themecolor}\discretionary{}{}{\textbar}}\hspace{0.25em}}
 
 \newcommand{\coloredbullet}{{\color{\@themecolor} \textbullet}}
 
@@ -176,11 +178,11 @@ Position: & \@claimedposition \\
 
 \newcommand\createskills[1]{%
 \explanationdetail{
-  \begin{tabular}{rl}
+  \begin{tabularx}{\linewidth}{r>{\raggedright\arraybackslash}X}
     \makeatletter
     \@for\thisitem:=#1\do{\thisitem\\[0.1cm]}
     \makeatother
-    \end{tabular}
+    \end{tabularx}
 }
 }
 

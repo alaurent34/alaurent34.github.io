@@ -2,7 +2,7 @@
 
 \setname{\huge Antoine}{Laurent\\ \large{Ingénieur de données \& IA}}
 \setaddress{Montréal/Canada}
-\setmobile{(438) 921-1701}
+\ifdefined\publicversion\else\setmobile{(438) 921-1701}\fi % omis du PDF publié sur le site
 \setmail{antoine@famille-laurent.com}
 \setposition{Ingénieur de données \& IA} %ignored for now
 \setlinkedinaccount{https://www.linkedin.com/in/antoine-laurent-105300164/}
@@ -85,7 +85,8 @@ de 3 personnes. Expertise distinctive en données géospatiales et de mobilité,
     \newcommand{\skillone}{\createskill{Domaines}{Ingénierie de données \cpshalf IA générative (RAG, agents) \cpshalf Données géospatiales \cpshalf Confidentialité des données}}
     \newcommand{\skilltwo}{\createskill{Données}{Airflow \cpshalf Dagster \cpshalf dbt \cpshalf PostgreSQL \cpshalf PostGIS \cpshalf SQL Server \cpshalf RabbitMQ \cpshalf (geo)pandas \cpshalf Grafana}}
     \newcommand{\skillthree}{\createskill{IA}{LangGraph \cpshalf Embeddings Cohere \cpshalf LLM (GPT) \cpshalf RAG \cpshalf DeepEval \cpshalf FastAPI \cpshalf scikit-learn}}
-    \newcommand{\skillfour}{\createskill{Langages \& outils}{\textbf{\emph{Expérimenté:}} \ \ Python \cpshalf SQL \cpshalf Bash \ \ \textbf{\emph{Familier:}} \ \ Java \ \ \textbf{\emph{Outils:}} \ \ Docker \cpshalf Azure DevOps (CI/CD) \cpshalf Git \cpshalf Linux}}
-    \newcommand{\skillfive}{\createskill{Langues}{\textbf{\emph{Maternelle:}} \ \ Français \ \ \textbf{\emph{Courant:}} \ \ Anglais \ \ \textbf{\emph{Intermédiaire (B2):}} \ \ Espagnol}}
-    \createskills{\skillone, \skilltwo, \skillthree, \skillfour, \skillfive}
+    \newcommand{\skillfour}{\createskill{Langages}{\textbf{\emph{Expérimenté:}} \ \ Python \cpshalf SQL \cpshalf Bash \ \ \textbf{\emph{Familier:}} \ \ Java}}
+    \newcommand{\skillfive}{\createskill{Outils}{Docker \cpshalf Azure DevOps (CI/CD) \cpshalf Git \cpshalf Linux}}
+    \newcommand{\skillsix}{\createskill{Langues}{\textbf{\emph{Maternelle:}} \ \ Français \ \ \textbf{\emph{Courant:}} \ \ Anglais \ \ \textbf{\emph{Intermédiaire (B2):}} \ \ Espagnol}}
+    \createskills{\skillone, \skilltwo, \skillthree, \skillfour, \skillfive, \skillsix}
 \end{document}
