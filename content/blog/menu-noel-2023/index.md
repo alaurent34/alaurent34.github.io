@@ -1,4 +1,13 @@
-# Menu de noel 2023
+---
+title: "Menu de Noël 2023"
+date: 2023-12-25
+description: "Menu végétalien de Noël 2023 et liste de courses : planche dégustation, salades, pizzas maison, tiramisu et cookie géant."
+categories: ["food"]
+tags: ["noel", "vegan", "recettes"]
+lang: "fr"
+aliases:
+  - /recettes/25_dec_2023.html
+---
 
 ## Mise en bouche
 
@@ -26,10 +35,9 @@ Si c'est trop complexe il y a le [cookie](https://patateetcornichon.com/recettes
 
 ## Liste de courses
 
-Salade
-------
+### Salade
 
-Salade Fattoush:
+Salade Fattoush :
 
 - Salade romaine : 3 à 4 têtes
 - Tomates cerise : les gros pots (4 cup à vue d'oueil)
@@ -39,20 +47,19 @@ Salade Fattoush:
 - Citron : 1 unité
 - Zatar (épice)
 
-Salade riz sauvage:
+Salade riz sauvage :
 
 - Riz sauvage : 1 tasse
 - (Bébé) roquette : 1 sac
 - Pomme grenade : 1 unité
 - Pecan : 250g
-- Cerise/canneberge séchées: 250g
+- Cerise/canneberge séchées : 250g
 - Citron : 1 unité
 - Moutarde de dijon
 
-Pizza
------
+### Pizza
 
-Pate à pizza (1 pizza):
+Pâte à pizza (1 pizza) :
 
 - Farine : 300g
 - Levure boulanger : 1 c. à thé
@@ -74,10 +81,9 @@ Topping blanche :
 - Figues
 - Asperges
 
-Tiramitsu
----------
+### Tiramitsu
 
-La crème
+La crème :
 
 - Tofu soyeux : 500 (g)
 - Yaourt végétal : 200 (g)
@@ -86,7 +92,7 @@ La crème
 - Agar-agar : 5 (g)
 - Sucre glace : 115 (g)
 
-La génoise
+La génoise :
 
 - Farine t55 : 220g
 - Sucre : 110g
@@ -96,13 +102,11 @@ La génoise
 - Huile : 25 mL
 - Lait végétal : 270 mL
 - Vinaigre de cidre : 20 mL
-
 - Espresso allongé : 1
 - Amaretto : 2 c. à soupe
 - Cacao en poudre : 1 c. à café
 
-Cookie Géant
-------------
+### Cookie Géant
 
 - Margarine végétale : 105 (g)
 - Sucre : 100 (g)
@@ -111,4 +115,3 @@ Cookie Géant
 - Farine : 150 (g)
 - Pépites de chocolat : 90 (g)
 - Noix : 80 (g)
-

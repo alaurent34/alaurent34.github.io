@@ -1,3 +1,14 @@
+---
+title: "Idées de menu — 24 décembre 2023"
+date: 2023-12-24
+categories: ["food"]
+tags: ["noel", "vegan", "recettes"]
+lang: "fr"
+draft: true
+aliases:
+  - /recettes/24_dec_2023.html
+---
+
 À compléter / changer avec tes idées
 
 ## Mise en bouche
@@ -31,4 +42,3 @@ Idées :
 ## Dessert
 
 - ???
-
