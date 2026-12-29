@@ -14,6 +14,9 @@ enableRobotsTXT = true
 [markup.goldmark.renderer]
   unsafe = true             # ox-hugo emits raw HTML for some org constructs
 
+[markup.goldmark.parser]
+  wrapStandAloneImageWithinParagraph = false
+
 [markup.goldmark.parser.attribute]
   block = true              # allows {.lead} after a paragraph
 
