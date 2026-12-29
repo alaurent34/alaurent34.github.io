@@ -1,0 +1,35 @@
+#+title: Post title
+#+date: 2026-12-28
+#+description: One sentence used for the post card, RSS and search engines.
+#+hugo_categories: tech
+#+hugo_tags:
+#+hugo_draft: true
+#+hugo_custom_front_matter: :lang en
+#+hugo_bundle: post-slug
+#+export_file_name: index
+
+# How to use: copy this file to content-org/blog/<post-slug>/index.org, then
+# set the slug in #+hugo_bundle above to the same <post-slug>.
+#
+# - #+hugo_categories: one of tech, food, urban (several allowed, space-separated).
+# - #+hugo_custom_front_matter: use :lang fr for posts written in French.
+# - Delete #+hugo_draft (or set it to false) to publish.
+# - Saving the file exports it to content/blog/<post-slug>/index.md.
+#
+# Images: put them next to this file and link them with [[file:photo.jpg]].
+# ox-hugo copies them into the bundle, and Hugo resizes them (max 1600px, WebP).
+# A #+caption or #+attr_html turns the image into a {{< figure >}} shortcode,
+# which is NOT resized: resize those by hand.
+
+First paragraph: it becomes the summary on the home page if there is no
+description.
+
+* A section heading
+
+Text, [[https://example.com][links]], =code=, and:
+
+#+begin_src python
+print("source blocks are syntax highlighted")
+#+end_src
+
+[[file:photo.jpg]]
