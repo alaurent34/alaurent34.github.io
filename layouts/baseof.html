@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="{{ .Params.lang | default site.Language.Locale }}">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="{{ if .Description }}{{ .Description }}{{ else if and .IsPage .Summary }}{{ .Summary | plainify | truncate 160 }}{{ else }}{{ site.Params.description }}{{ end }}">
+        <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} — {{ site.Title }}{{ end }}</title>
+        <link rel="canonical" href="{{ .Permalink }}">
+        {{- with .OutputFormats.Get "rss" }}
+        <link rel="alternate" type="application/rss+xml" href="{{ .RelPermalink }}" title="{{ site.Title }}">
+        {{- end }}
+        <link href="data:image/x-icon;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQEAYAAABPYyMiAAAABmJLR0T///////8JWPfcAAAACXBIWXMAAABIAAAASABGyWs+AAAAF0lEQVRIx2NgGAWjYBSMglEwCkbBSAcACBAAAeaR9cIAAAAASUVORK5CYII=" rel="icon" type="image/x-icon">
+        <link href="https://fonts.googleapis.com/css?family=Karla&display=swap" rel="stylesheet">
+        {{- with resources.Get "style.css" | minify | fingerprint }}
+        <link rel="stylesheet" href="{{ .RelPermalink }}">
+        {{- end }}
+        {{- block "head" . }}{{ end }}
+    </head>
+    <body>
+        {{ block "header" . }}{{ partial "header.html" . }}{{ end }}
+        <main>
+            {{ block "main" . }}{{ end }}
+        </main>
+        <footer id="footer">
+            {{ block "footer" . }}<p><a href="{{ site.Home.RelPermalink }}">← Back to the homepage</a></p>{{ end }}
+        </footer>
+    </body>
+</html>

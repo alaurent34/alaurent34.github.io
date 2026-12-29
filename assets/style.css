@@ -471,3 +471,165 @@ main {
     letter-spacing: 0.08em;
     text-transform: uppercase;
 }
+
+
+/* ------------------------------------------------------------------ */
+/* Hugo pages (layouts/). Legacy HTML pages don't use these classes.  */
+/* ------------------------------------------------------------------ */
+
+.post-list {
+    display: grid;
+    gap: 0.75rem;
+}
+
+/* Long-form text: posts and the about blurb. */
+.prose {
+    min-width: 0;
+    overflow-wrap: break-word;
+}
+
+.prose > :first-child {
+    margin-top: 0;
+}
+
+.prose h2 { margin-top: 2.25rem; }
+.prose h3 { margin-top: 1.75rem; }
+.prose h4 { margin-top: 1.5rem; }
+
+.prose ul,
+.prose ol {
+    padding-left: 1.4rem;
+}
+
+.prose figure {
+    margin: 1.5rem 0;
+}
+
+.prose figcaption {
+    color: var(--muted);
+    font-size: 0.85rem;
+    text-align: center;
+}
+
+.prose img {
+    display: block;
+    margin: 1.5rem auto;
+    border-radius: 0.5rem;
+}
+
+.prose blockquote {
+    margin: 1.25rem 0;
+    padding: 0.25rem 1rem;
+    color: var(--muted);
+    border-left: 4px solid var(--line);
+}
+
+.prose pre {
+    padding: 1rem;
+    overflow-x: auto;
+    border: 1px solid var(--line);
+    border-radius: 0.6rem;
+    font-size: 0.85rem;
+    line-height: 1.5;
+}
+
+.prose :not(pre) > code {
+    padding: 0.1em 0.3em;
+    background: #eef1f3;
+    border-radius: 0.3em;
+    font-size: 0.9em;
+}
+
+.prose table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    margin: 1rem 0;
+    border-collapse: collapse;
+}
+
+.prose th,
+.prose td {
+    padding: 0.45rem 0.6rem;
+    border: 1px solid var(--line);
+}
+
+.prose th {
+    background: #eef5f2;
+}
+
+.prose hr {
+    margin: 2rem 0;
+    border: 0;
+    border-top: 1px solid var(--line);
+}
+
+/* Category / tag chips. */
+.post-terms {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 2rem 0 0;
+}
+
+.section > .post-terms:first-child {
+    margin: 0 0 1.5rem;
+}
+
+.chip {
+    padding: 0.2rem 0.7rem;
+    color: #35634a;
+    background: #eef5f2;
+    border: 1px solid #d4e7dc;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.chip-tag {
+    color: var(--muted);
+    background: transparent;
+    border-color: var(--line);
+    font-weight: 400;
+}
+
+/* Archive lists (/blog/, /categories/food/). */
+.year {
+    margin: 1.75rem 0 0.5rem;
+    color: var(--muted);
+    font-size: 1rem;
+}
+
+.year:first-of-type {
+    margin-top: 0;
+}
+
+.archive,
+.term-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.archive li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0 1rem;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.archive small,
+.term-list small {
+    color: var(--muted);
+}
+
+.term-list li {
+    margin: 0.5rem 0;
+}
+
+.section-intro-block {
+    margin-bottom: 1.5rem;
+}

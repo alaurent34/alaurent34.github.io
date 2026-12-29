@@ -1,0 +1,9 @@
+{{- /* A post teaser. Context: a page. */ -}}
+<article class="post-card">
+    <p class="post-date">{{ partial "post-meta.html" . }}</p>
+    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    {{- with .Description | default .Summary }}
+    <p>{{ . | plainify | truncate 220 }}</p>
+    {{- end }}
+    <a class="text-link" href="{{ .RelPermalink }}">Read the post <span aria-hidden="true">→</span></a>
+</article>

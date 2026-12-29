@@ -1,0 +1,102 @@
+{{ define "head" }}
+        <script type="application/ld+json">
+        {{ dict
+            "@context" "https://schema.org"
+            "@type" "Person"
+            "url" site.Home.Permalink
+            "name" site.Title
+            "jobTitle" site.Params.jobTitle
+            "address" (dict "@type" "PostalAddress" "addressLocality" "Montréal" "addressCountry" "CA")
+            "sameAs" (slice site.Params.github site.Params.linkedin)
+          | jsonify | safeJS }}
+        </script>
+{{ end }}
+
+{{ define "header" }}
+<header class="site-header">
+    <p class="eyebrow">{{ site.Params.location }}</p>
+    <h1 class="title cyan">{{ site.Title }}</h1>
+    <p class="tagline">{{ site.Params.tagline }}</p>
+    <nav class="site-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        {{- if where site.RegularPages "Section" "blog" }}
+        <a href="#latest">Latest</a>
+        {{- end }}
+        {{- with hugo.Data.wishlist }}
+        <a href="#wishlist">Wishlist</a>
+        {{- end }}
+        <a href="#contact">Contact</a>
+        <a href="{{ site.Params.cv | relURL }}">CV</a>
+    </nav>
+</header>
+{{ end }}
+
+{{ define "main" }}
+<section id="about" class="section" aria-labelledby="about-title">
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">A little introduction</p>
+            <h2 id="about-title" class="subtitle springgreen">About</h2>
+        </div>
+    </div>
+    <div class="prose">{{ .Content }}</div>
+</section>
+
+{{- $posts := where site.RegularPages "Section" "blog" }}
+{{- with $posts }}
+<section id="latest" class="section" aria-labelledby="latest-title">
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">Notes on tech, food &amp; cities</p>
+            <h2 id="latest-title" class="subtitle pink">Latest</h2>
+        </div>
+        {{- with site.GetPage "/blog" }}
+        <a class="text-link" href="{{ .RelPermalink }}">All posts <span aria-hidden="true">→</span></a>
+        {{- end }}
+    </div>
+    <div class="post-list">
+        {{- range first 3 . }}
+        {{ partial "post-card.html" . }}
+        {{- end }}
+    </div>
+</section>
+{{- end }}
+
+{{- /* Rendered once data/wishlist.yaml exists (step 3 of the migration). */}}
+{{- with hugo.Data.wishlist }}
+<section id="wishlist" class="section" aria-labelledby="wishlist-title">
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">For birthdays &amp; Christmas</p>
+            <h2 id="wishlist-title" class="subtitle yellish">Wishlist</h2>
+        </div>
+        {{- with site.GetPage "/wishlist" }}
+        <a class="text-link" href="{{ .RelPermalink }}">Full wishlist <span aria-hidden="true">→</span></a>
+        {{- end }}
+    </div>
+    <ul class="wishlist-list">
+        {{- range $i, $item := first 3 (where .items "received" "ne" true) }}
+        <li class="wishlist-item">
+            <span class="wishlist-number" aria-hidden="true">{{ printf "%02d" (add $i 1) }}</span>
+            <div>
+                <h3><a href="{{ with site.GetPage "/wishlist" }}{{ .RelPermalink }}{{ end }}#{{ $item.id }}">{{ $item.name }}</a></h3>
+                <p>{{ $item.blurb | markdownify }}</p>
+            </div>
+        </li>
+        {{- end }}
+    </ul>
+</section>
+{{- end }}
+
+<section id="contact" class="section contact" aria-labelledby="contact-title">
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">Say hello</p>
+            <h2 id="contact-title" class="subtitle orchid">Contact</h2>
+        </div>
+    </div>
+    {{ partial "contact.html" . }}
+</section>
+{{ end }}
+
+{{ define "footer" }}<p>Thanks for stopping by.</p>{{ end }}

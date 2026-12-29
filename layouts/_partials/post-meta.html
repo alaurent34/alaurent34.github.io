@@ -1,0 +1,4 @@
+{{- /* "February 9, 2025 · French · food" — date, language (if not English), categories. */ -}}
+<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+{{- with .Params.lang }}{{ if eq . "fr" }} · French{{ end }}{{ end }}
+{{- with .GetTerms "categories" }} · {{ range $i, $t := . }}{{ if $i }}, {{ end }}{{ $t.LinkTitle }}{{ end }}{{ end }}

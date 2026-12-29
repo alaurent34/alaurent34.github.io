@@ -1,0 +1,37 @@
+{{- /* Section lists (/blog/), taxonomy lists (/categories/) and term pages (/categories/food/). */ -}}
+{{ define "main" }}
+<section class="section">
+    {{- with .Content }}
+    <div class="prose section-intro-block">{{ . }}</div>
+    {{- end }}
+
+    {{- if eq .Kind "taxonomy" }}
+    <ul class="term-list">
+        {{- range .Pages.ByTitle }}
+        <li><a class="chip" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a> <small>{{ len .Pages }} post{{ if ne (len .Pages) 1 }}s{{ end }}</small></li>
+        {{- end }}
+    </ul>
+    {{- else }}
+
+    {{- if eq .Section "blog" }}{{ with site.Taxonomies.categories }}
+    <nav class="post-terms" aria-label="Categories">
+        {{- range .Alphabetical }}<a class="chip" href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }}</a>{{ end }}
+    </nav>
+    {{- end }}{{ end }}
+
+    {{- range .Pages.GroupByDate "2006" }}
+    <h2 class="year">{{ .Key }}</h2>
+    <ul class="archive">
+        {{- range .Pages }}
+        <li>
+            <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+            <small>{{ partial "post-meta.html" . }}</small>
+        </li>
+        {{- end }}
+    </ul>
+    {{- else }}
+    <p>Nothing here yet.</p>
+    {{- end }}
+    {{- end }}
+</section>
+{{ end }}

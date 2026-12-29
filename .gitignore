@@ -10,3 +10,8 @@
 # Compiled CVs inside the source folder
 # (`make` copies the public English PDF to static/cv.pdf, which is committed)
 cv_antoine_laurent/*.pdf
+
+# Hugo
+/public/
+/resources/_gen/
+.hugo_build.lock

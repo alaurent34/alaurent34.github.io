@@ -1,0 +1,20 @@
+{{- with site.Params.email }}
+<p>You can reach me at <span id="contact-email" data-u="{{ .user }}" data-d="{{ .domain }}">{{ .user }} at {{ replace .domain "." " dot " }}</span>.</p>
+<script>
+(function () {
+    var el = document.getElementById('contact-email');
+    el.addEventListener('click', function () {
+        window.location.href = 'mail' + 'to:' + el.dataset.u + '@' + el.dataset.d;
+    });
+    el.style.cursor = 'pointer';
+    el.style.textDecoration = 'underline';
+})();
+</script>
+{{- end }}
+<p class="social-links">
+    {{- with site.Params.linkedin }}<a href="{{ . }}">LinkedIn</a><span aria-hidden="true">·</span>{{ end }}
+    {{- with site.Params.github }}<a href="{{ . }}">GitHub</a><span aria-hidden="true">·</span>{{ end }}
+    <a href="{{ site.Params.cv | relURL }}">CV</a>
+    <span aria-hidden="true">·</span>
+    <a href="{{ with site.Home.OutputFormats.Get "rss" }}{{ .RelPermalink }}{{ end }}">RSS</a>
+</p>

@@ -1,0 +1,18 @@
+{{- /* Header for every page except the home page. Pass a page as context. */ -}}
+<header class="site-header">
+    {{- with .Params.eyebrow }}
+    <p class="eyebrow">{{ . }}</p>
+    {{- else }}{{ if .IsPage }}
+    <p class="eyebrow">{{ partial "post-meta.html" . }}</p>
+    {{- end }}{{ end }}
+    <h1 class="title cyan">{{ .Title }}</h1>
+    {{- with .Params.tagline }}
+    <p class="tagline">{{ . | markdownify }}</p>
+    {{- end }}
+    <nav class="site-nav" aria-label="Site navigation">
+        <a href="{{ site.Home.RelPermalink }}">← Home</a>
+        {{- with site.GetPage "/blog" }}{{ if ne $.RelPermalink .RelPermalink }}
+        <a href="{{ .RelPermalink }}">All posts</a>
+        {{- end }}{{ end }}
+    </nav>
+</header>

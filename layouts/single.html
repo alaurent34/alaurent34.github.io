@@ -1,0 +1,20 @@
+{{ define "main" }}
+<article class="section prose"{{ with .Params.lang }} lang="{{ . }}"{{ end }}>
+    {{ .Content }}
+    {{- $cats := .GetTerms "categories" }}
+    {{- $tags := .GetTerms "tags" }}
+    {{- if or $cats $tags }}
+    <p class="post-terms">
+        {{- range $cats }}<a class="chip" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}
+        {{- range $tags }}<a class="chip chip-tag" href="{{ .RelPermalink }}">#{{ .LinkTitle }}</a>{{ end }}
+    </p>
+    {{- end }}
+</article>
+{{ end }}
+
+{{ define "footer" }}
+<p>
+    {{- with site.GetPage "/blog" }}<a href="{{ .RelPermalink }}">← All posts</a> · {{ end -}}
+    <a href="{{ site.Home.RelPermalink }}">Home</a>
+</p>
+{{ end }}

@@ -1,0 +1,37 @@
+baseURL = "https://antoinelaurent.dev/"
+locale = "en-ca"
+title = "Antoine Laurent"
+enableRobotsTXT = true
+
+# Posts live in content/blog/ so the existing /blog/ URL keeps working.
+[permalinks.page]
+  blog = "/blog/:contentbasename/"   # = the bundle folder name
+
+[taxonomies]
+  category = "categories"   # tech, food, urban (ox-hugo: #+hugo_categories / @tag)
+  tag = "tags"              # ox-hugo: plain org tags
+
+[markup.goldmark.renderer]
+  unsafe = true             # ox-hugo emits raw HTML for some org constructs
+
+[markup.goldmark.parser.attribute]
+  block = true              # allows {.lead} after a paragraph
+
+[markup.highlight]
+  style = "github"          # inline colours, no extra CSS to maintain
+
+[services.rss]
+  limit = 20
+
+[params]
+  description = "Antoine Laurent’s corner of the web: data engineering, cities, food, and a few things he enjoys."
+  location = "Montréal, Canada"
+  tagline = "Data engineer, urban-data enthusiast, and everyday coffee fan."
+  jobTitle = "Data Engineer"
+  cv = "cv.pdf"
+  github = "https://www.github.com/alaurent34"
+  linkedin = "https://www.linkedin.com/in/antoine-laurent-105300164/"
+  # Assembled in JavaScript so the address isn't sitting in the HTML for scrapers.
+  [params.email]
+    user = "antoine"
+    domain = "famille-laurent.com"
